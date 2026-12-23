@@ -29,7 +29,6 @@ jobs:
           curl -s "https://raw.githubusercontent.com/databay-labs/free-proxy-list/refs/heads/master/socks4.txt" >> all.txt
           curl -s "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks4.txt" >> all.txt
           curl -s "https://raw.githubusercontent.com/ClearProxy/checked-proxy-list/main/socks4/raw/all.txt" >> all.txt
-          curl -s "https://raw.githubusercontent.com/ClearProxy/checked-proxy-list/main/socks4/raw/all.txt" >> all.txt
           curl -s "https://raw.githubusercontent.com/officialputuid/ProxyForEveryone/refs/heads/main/socks4/socks4.txt" >> all.txt
           curl -s "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/protocols/socks4/data.txt" >> all.txt   
           curl -s "https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/refs/heads/main/Stable/socks4.txt" >> all.txt
