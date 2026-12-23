@@ -41,7 +41,7 @@ jobs:
             "https://github.com/Thordata/awesome-free-proxy-list/raw/refs/heads/main/proxies/socks4.txt"
             "https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/socks4.txt"
             "https://free-proxy-list.net/"
-            "https://raw.githubusercontent.com/vmheaven/VMHeaven-Free-Proxy-Updated/main/socks4.txt"
+            "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/refs/heads/main/socks4.txt"
           )
 
           for url in "${sources[@]}"; do
