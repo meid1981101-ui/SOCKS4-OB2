@@ -28,7 +28,6 @@ jobs:
             "https://raw.githubusercontent.com/casals-ar/proxy-list/refs/heads/main/socks4"
             "https://raw.githubusercontent.com/ProxyScraper/ProxyScraper/refs/heads/main/socks4.txt"
             "https://api.openproxylist.xyz/socks4.txt"
-            "https://raw.githubusercontent.com/zevtyardt/proxy-list/main/socks4.txt"
             "https://raw.githubusercontent.com/casa-ls/proxy-list/refs/heads/main/socks4"
             "https://api.proxyscrape.com/v3/free-proxy-list/get?request=displayproxies&protocol=socks4&proxy_format=ipport&format=text&timeout=20000"
             "https://raw.githubusercontent.com/databay-labs/free-proxy-list/refs/heads/master/socks4.txt"
